@@ -1,0 +1,12 @@
+{"trades": [
+ {"id": "t1", "sku": "H100-SXM", "price": 2.10, "term_months": 1, "region": "us", "day": 98},
+ {"id": "t2", "sku": "H100-SXM", "price": 1.85, "term_months": 6, "region": "us", "day": 95},
+ {"id": "t3", "sku": "H100-SXM", "price": 2.00, "term_months": 1, "region": "eu", "day": 99},
+ {"id": "t4", "sku": "H100-SXM", "price": 0.40, "term_months": 1, "region": "us", "day": 97},
+ {"id": "t5", "sku": "H100-SXM", "price": 1.80, "term_months": 12, "region": "us", "day": 90},
+ {"id": "t6", "sku": "H100-SXM", "price": 2.60, "term_months": 1, "region": "us", "day": 40},
+ {"id": "t7", "sku": "A100-80G", "price": 1.10, "term_months": 1, "region": "us", "day": 99}],
+ "quotes": [
+ {"seller": "Seller A", "sku": "H100-SXM", "price": 1.79, "term_months": 12, "region": "us"},
+ {"seller": "Seller B", "sku": "H100-SXM", "price": 2.25, "term_months": 1, "region": "us"},
+ {"seller": "Seller C", "sku": "H100-SXM", "price": 1.95, "term_months": 3, "region": "apac"}]}
